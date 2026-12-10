@@ -1,0 +1,9 @@
+bash -c '
+  cd ~/Dropbox/Desenvolvimento/github/Finance-Helper/ 
+  ./update.sh
+  sh update-cripto.sh
+  git add data
+  git commit -m "Atualizações Automatizadas" 
+  git push
+'
+
